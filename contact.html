@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Dr Mark Tang</title>
+  <meta name="description" content="Contact Dr Mark Tang - Infectious Diseases Physician. Locations at John Fawkner Private Hospital and East Melbourne Specialists.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Dr Mark Tang <span>MBBS, FRACP</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">About Me</a></li>
+        <li><a href="contact.html" class="active">Contact Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <div class="page-header">
+        <h1>Contact Me</h1>
+        <p class="subtitle">Get in touch</p>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- Left: Contact Form -->
+        <div class="contact-form-section">
+          <h2>Send a Message</h2>
+          <p>Fill out the form below and we will get back to you as soon as possible.</p>
+
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+              <label for="mobile">Mobile Number</label>
+              <input type="tel" id="mobile" name="mobile" placeholder="04XX XXX XXX">
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+              <textarea id="description" name="description" required placeholder="Please describe what you would like to discuss..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message</button>
+
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+
+        <!-- Right: Maps & Locations -->
+        <div class="contact-locations-section">
+          <h2>Locations</h2>
+          <p>Dr Tang consults at the following locations.</p>
+
+          <div class="location-card">
+            <div class="map-container">
+              <iframe
+                src="https://maps.google.com/maps?q=275+Moreland+Road,+Coburg+VIC+3058,+Australia&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="John Fawkner Private Hospital location">
+              </iframe>
+            </div>
+            <div class="location-info">
+              <h3>John Fawkner Private Hospital</h3>
+              <address>
+                275 Moreland Road<br>
+                Coburg VIC 3058
+              </address>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <div class="map-container">
+              <iframe
+                src="https://maps.google.com/maps?q=Suite+8.2,+Level+8,+124+Grey+Street,+East+Melbourne+VIC+3002,+Australia&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="East Melbourne Specialists location">
+              </iframe>
+            </div>
+            <div class="location-info">
+              <h3>East Melbourne Specialists</h3>
+              <address>
+                Suite 8.2, Level 8<br>
+                124 Grey Street<br>
+                East Melbourne VIC 3002
+              </address>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dr Mark Tang. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
