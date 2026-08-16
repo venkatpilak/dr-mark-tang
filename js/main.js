@@ -10,6 +10,17 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // Hero slideshow crossfade
+  var slides = document.querySelectorAll('.hero-slide');
+  if (slides.length > 1) {
+    var current = 0;
+    setInterval(function () {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 5000);
+  }
+
   // Contact form handling
   var form = document.getElementById('contactForm');
   var status = document.getElementById('formStatus');
